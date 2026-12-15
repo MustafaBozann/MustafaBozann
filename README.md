@@ -22,6 +22,4 @@ Each README explains why I built it, what happened, and the bugs I found in my o
 
 I design the tasks and check every result myself. AI coding tools help me write the code.
 
-Before this I worked on [Synex](https://github.com/MustafaBozann/Synex), a drone project.
-
 If you want a custom environment or a set of tasks, open an issue on any of the repos.
