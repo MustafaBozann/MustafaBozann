@@ -25,6 +25,10 @@ LOGOS = {n: re.search(r'd="([^"]+)"', (HERE / f"{n}.svg").read_text(encoding="ut
 
 # name, tag, description lines, rows of (label, logo or None, passed, total)
 CARDS = [
+    ("ai-bugfix-test-fonttools", "coding task, Dec 2026",
+     ["A real bug from fontTools: is a point inside a glyph?", "Packaged as a Harbor task with hidden tests."],
+     [("GPT-5.6 Sol, runs passed", "openai", 0, 9),
+      ("Nemotron-3.5 Super 120B, runs passed", "nvidia", 0, 10)]),
     ("ai-bugfix-test-markdown-it-py", "coding task, Dec 2026",
      ["A real bug from the markdown-it-py parser, packaged", "as a Harbor task with hidden tests."],
      [("GPT-5.6 Sol, runs passed", "openai", 3, 10),
