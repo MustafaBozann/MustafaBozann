@@ -30,8 +30,8 @@ along the way.
 
 ### Tasks I don't publish
 
-I keep a few more real-bug tasks private, so they don't end up in anyone's training data. On two of them
-GPT-5.6 Sol has failed every run so far, 9 of 9 and 8 of 8. If you want to see one, ask me.
+I keep a few more real-bug tasks private, so they don't end up in anyone's training data. GPT-5.6 Sol failed
+one of them in all 9 runs, and passed another only once in 10. If you want to see one, ask me.
 
 ### How I work
 
