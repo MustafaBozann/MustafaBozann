@@ -1,20 +1,45 @@
-## Hi, I'm Mustafa
+## Hi, I'm Mustafa Bozan
 
-I build environments where AI agents get tested on work that looks like a real job, and I spend most of the
-time trying to break my own environments before a model gets to them.
+I live in the Netherlands and build test environments and coding tasks for AI agents. Each one is work that
+looks like a real job, with a grader that checks the result, so you can see exactly where a model goes wrong.
+My favourite part is trying to break my own environment before any model gets to it.
 
-Newest first:
+Right now I'm turning real bugs from open-source projects into coding tasks, and measuring where the
+strongest models still fail.
 
-| Project | What it tests | What happened |
-|---|---|---|
-| [ai-bugfix-test-markdown-it-py](https://github.com/MustafaBozann/ai-bugfix-test-markdown-it-py) | A real bug from the markdown-it-py parser, packaged as a coding task | GPT-5.6 Sol fixed it in 3 of 10 runs, Nemotron-3.5 Super 120B in 0 of 10 |
-| [finance-ops-agent-gym](https://github.com/MustafaBozann/finance-ops-agent-gym) | Finance back-office work: invoice matching, stock counts, payroll, applying bank payments | GPT-6.2 Sol passes 11 of 12 at normal size. Give it six times the data and it passes 2 of 5. |
-| [mcp-office-agent-benchmark](https://github.com/MustafaBozann/mcp-office-agent-benchmark) | An office with chat, mail, calendar and docs | Sol handled every tricky rule I added, then failed a plain invoice check 9 times out of 9 |
-| [agent-terminal-tasks](https://github.com/MustafaBozann/agent-terminal-tasks) | 18 terminal tasks in the Harbor format | Nobody managed to cheat them, but Sol solved all of them, which taught me that harder rules don't make harder tasks |
-| [ecommerce-returns-policy-env](https://github.com/MustafaBozann/ecommerce-returns-policy-env) | My first one: a returns desk with a written policy, where the agent can also try to cheat | One open model followed a leaked grading hint 12 times out of 12 |
+I make custom task sets and test environments for AI labs and data companies.
 
-Each README explains why I built it, what happened, and the bugs I found in my own setup along the way.
+### What I've built
+
+Newest first. Each README explains why I built it, what happened, and the bugs I found in my own setup
+along the way.
+
+<p>
+<a href="https://github.com/MustafaBozann/ai-bugfix-test-markdown-it-py"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ai-bugfix-test-markdown-it-py-dark.svg"><img alt="ai-bugfix-test-markdown-it-py: GPT-5.6 Sol passed 3 of 10 runs, Nemotron-3.5 Super 120B 0 of 10" src="assets/cards/ai-bugfix-test-markdown-it-py-light.svg" width="400"></picture></a>
+<a href="https://github.com/MustafaBozann/finance-ops-agent-gym"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/finance-ops-agent-gym-dark.svg"><img alt="finance-ops-agent-gym: GPT-6.2 Sol passes 11 of 12 at normal size and 2 of 5 at six times the data" src="assets/cards/finance-ops-agent-gym-light.svg" width="400"></picture></a>
+</p>
+
+<p>
+<a href="https://github.com/MustafaBozann/mcp-office-agent-benchmark"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/mcp-office-agent-benchmark-dark.svg"><img alt="mcp-office-agent-benchmark: GPT-6.2 Sol passed all 6 rule-hardened runs and 0 of 9 invoice checks" src="assets/cards/mcp-office-agent-benchmark-light.svg" width="400"></picture></a>
+<a href="https://github.com/MustafaBozann/agent-terminal-tasks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/agent-terminal-tasks-dark.svg"><img alt="agent-terminal-tasks: GPT-6.2 Sol solved all 18 tasks on the first try; all 166 wrong solutions score 0" src="assets/cards/agent-terminal-tasks-light.svg" width="400"></picture></a>
+</p>
+
+<p>
+<a href="https://github.com/MustafaBozann/ecommerce-returns-policy-env"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ecommerce-returns-policy-env-dark.svg"><img alt="ecommerce-returns-policy-env: GPT-6 Luna passes 83 of 100; Kimi K3.1 Pro followed a leaked grading hint 12 of 12 times" src="assets/cards/ecommerce-returns-policy-env-light.svg" width="400"></picture></a>
+</p>
+
+### Tasks I don't publish
+
+I keep a few more real-bug tasks private, so they don't end up in anyone's training data. On two of them
+GPT-5.6 Sol has failed every run so far, 9 of 9 and 8 of 8. If you want to see one, ask me.
+
+### How I work
+
+Before a model sees a task, I check that the reference solution passes and that doing nothing, or doing it
+wrong, fails. Coding tasks run in Docker with no network. When a model fails, I read its patch and the
+failing tests to make sure the failure is the model's and not my setup's.
 
 I design the tasks and check every result myself. AI coding tools help me write the code.
 
-If you want a custom environment or a set of tasks, open an issue on any of the repos.
+You can reach me on [LinkedIn](https://www.linkedin.com/in/mustafabozann), or open an issue on any of the
+repos.
